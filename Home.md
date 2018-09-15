@@ -5,3 +5,4 @@ Loose bits to remember.
 [Finance](finance)  
 [News](news)  
 [Programming](programming)  
+[Wiredism](wiredism)  
