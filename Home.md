@@ -6,4 +6,5 @@ Loose bits to remember.
 [Music](music)  
 [News](news)  
 [Programming](programming)  
+[Wiki](wiki)  
 [Wiredism](wiredism)  
